@@ -1,0 +1,39 @@
+# TelecomX LATAM - Análisis de Evasión de Clientes
+
+Este proyecto realiza un análisis exploratorio y predictivo sobre la evasión de clientes en una empresa de telecomunicaciones de LATAM. El flujo incluye:
+
+- Extracción de datos desde una API pública.
+- Limpieza, transformación y estandarización de los datos.
+- Análisis exploratorio de datos (EDA) con visualizaciones avanzadas.
+- Modelado predictivo usando machine learning.
+- Evaluación de modelos y métricas de rendimiento.
+- Análisis de importancia de características.
+- Informe final con hallazgos y recomendaciones.
+
+## Uso
+
+1. Abre el archivo `TelecomX_LATAM.ipynb` en Jupyter Notebook o VS Code.
+2. Ejecuta las celdas en orden para reproducir el análisis completo.
+3. Consulta las visualizaciones interactivas y métricas de modelos.
+4. Revisa el informe final para recomendaciones y próximos pasos.
+
+## Requisitos
+
+- Python 3.8+
+- pandas, numpy, matplotlib, seaborn, plotly
+- scikit-learn, imbalanced-learn
+- requests, warnings
+
+## Estructura del Proyecto
+
+- `TelecomX_LATAM.ipynb`: Notebook principal con análisis completo
+- `TelecomX_diccionario.md`: Diccionario de variables del dataset
+- Modelos entrenados: Random Forest, Gradient Boosting, SVM
+
+## Diccionario de datos
+
+Consulta el archivo `TelecomX_diccionario.md` para detalles de las variables del dataset.
+
+## Resultados
+
+El modelo Random Forest mostró el mejor rendimiento con técnicas de balanceo SMOTE, logrando una precisión equilibrada en la predicción de evasión de clientes.
